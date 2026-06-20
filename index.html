@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENA | Batalla de Talentos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #langBtn {
+            position: absolute; top: 20px; right: 20px; background: transparent;
+            border: 2px solid var(--green); color: var(--green); padding: 10px 20px;
+            border-radius: 25px; cursor: pointer; font-weight: 800; z-index: 1000; transition: 0.3s;
+        }
+        #langBtn:hover { background: var(--green); color: black; }
+    </style>
+</head>
+<body>
+
+    <button id="langBtn" onclick="toggleLanguage()">ESPAÑOL</button>
+    <div class="bg-grid"></div>
+
+    <header>
+        <div class="logo">
+            <h1 class="translate" data-es="SENA" data-en="SENA">SENA</h1>
+            <span class="translate" data-es="BATALLA DE TALENTOS" data-en="TALENT BATTLE">BATALLA DE TALENTOS</span>
+        </div>
+        <nav>
+            <a href="#" class="translate" data-es="Inicio" data-en="Home">Inicio</a>
+            <a href="#categorias" class="translate" data-es="Categorías" data-en="Categories">Categorías</a>
+            <a href="#glosario" class="translate" data-es="Glosario" data-en="Glossary">Glosario</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="translate" data-es="MOSTRANDO EL TALENTO DEL SENA" data-en="SHOWCASING SENA TALENT">MOSTRANDO EL TALENTO DEL SENA</h1>
+            <p class="translate" data-es="La plataforma oficial para mostrar, competir y destacar tu creatividad." data-en="The official platform to showcase, compete and highlight your creativity.">La plataforma oficial para mostrar, competir y destacar tu creatividad.</p>
+            <div class="actions">
+                <a href="#categorias" class="btn-secondary translate" data-es="Ver Categorías" data-en="View Categories">Ver Categorías</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="categorias" id="categorias">
+        <h2 class="translate" data-es="ESCENARIOS CENTRALES" data-en="MAIN STAGES">ESCENARIOS CENTRALES</h2>
+        <h3 class="translate" data-es="(DA CLICK A LAS IMAGENES)" data-en="(CLICK ON THE IMAGES)">(DA CLICK A LAS IMAGENES)</h3>
+        <div class="hex-grid">
+            <a href="baile.html" class="hex"><img src="img/baile.jpg" alt="Baile"><span class="translate" data-es="Baile" data-en="Dance">Baile</span></a>
+            <a href="musica.html" class="hex"><img src="img/musica.jpg" alt="Música"><span class="translate" data-es="Música" data-en="Music">Música</span></a>
+            <a href="dibujo.html" class="hex"><img src="img/dibujo.jpg" alt="Dibujo"><span class="translate" data-es="Dibujo" data-en="Drawing">Dibujo</span></a>
+            <a href="poemas.html" class="hex"><img src="img/poemas.jpg" alt="Poemas"><span class="translate" data-es="Poemas" data-en="Poems">Poemas</span></a>
+        </div>
+    </section>
+
+    <section class="glosario" id="glosario" style="padding: 80px 20px; max-width: 900px; margin: 0 auto;">
+        <h2 class="translate" data-es="GLOSARIO DE TALENTOS" data-en="GLOSSARY OF TALENTS" style="text-align: center; color: var(--green); margin-bottom: 40px;">GLOSARIO DE TALENTOS</h2>
+        <div class="tabla-container" style="border: 1px solid var(--green); border-radius: 15px; overflow: hidden; background: rgba(255, 255, 255, 0.03);">
+            <table style="width: 100%; border-collapse: collapse; text-align: left; color: white;">
+                <thead>
+                    <tr style="background: rgba(57, 255, 20, 0.1);">
+                        <th style="padding: 15px; color: var(--green);" class="translate" data-es="Término" data-en="Term">Término</th>
+                        <th style="padding: 15px; color: var(--green);" class="translate" data-es="Definición" data-en="Definition">Definición</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="translate" data-es="Aprendiz" data-en="Apprentice">Aprendiz</td><td class="translate" data-es="Estudiante en formación técnica en el SENA." data-en="Student in technical training at SENA.">Estudiante en formación técnica en el SENA.</td></tr>
+                    <tr><td class="translate" data-es="Coreografía" data-en="Choreography">Coreografía</td><td class="translate" data-es="Movimientos diseñados para una pieza de baile." data-en="Movements designed for a dance piece.">Movimientos diseñados para una pieza de baile.</td></tr>
+                    <tr><td class="translate" data-es="Performance" data-en="Performance">Performance</td><td class="translate" data-es="Presentación artística en vivo." data-en="Live artistic presentation.">Presentación artística en vivo.</td></tr>
+                    <tr><td class="translate" data-es="Puesta en escena" data-en="Staging">Puesta en escena</td><td class="translate" data-es="Organización de elementos en el escenario." data-en="Organization of elements on stage.">Organización de elementos en el escenario.</td></tr>
+                    <tr><td class="translate" data-es="Poema" data-en="Poem">Poema</td><td class="translate" data-es="Texto que transmite sentimientos." data-en="Text that conveys feelings.">Texto que transmite sentimientos.</td></tr>
+                    <tr><td class="translate" data-es="Ritmo" data-en="Rhythm">Ritmo</td><td class="translate" data-es="Distribución de sonidos en el tiempo." data-en="Distribution of sounds in time.">Distribución de sonidos en el tiempo.</td></tr>
+                    <tr><td class="translate" data-es="Improvisación" data-en="Improvisation">Improvisación</td><td class="translate" data-es="Creación espontánea." data-en="Spontaneous creation.">Creación espontánea.</td></tr>
+                    <tr><td class="translate" data-es="Boceto" data-en="Sketch">Boceto</td><td class="translate" data-es="Dibujo preliminar artístico." data-en="Preliminary artistic drawing.">Dibujo preliminar artístico.</td></tr>
+                    <tr><td class="translate" data-es="Composición" data-en="Composition">Composición</td><td class="translate" data-es="Distribución de elementos visuales." data-en="Distribution of visual elements.">Distribución de elementos visuales.</td></tr>
+                    <tr><td class="translate" data-es="Técnica" data-en="Technique">Técnica</td><td class="translate" data-es="Habilidad para ejecutar una labor." data-en="Skill to perform a task.">Habilidad para ejecutar una labor.</td></tr>
+                    <tr><td class="translate" data-es="Armonía" data-en="Harmony">Armonía</td><td class="translate" data-es="Combinación equilibrada." data-en="Balanced combination.">Combinación equilibrada.</td></tr>
+                    <tr><td class="translate" data-es="Creatividad" data-en="Creativity">Creatividad</td><td class="translate" data-es="Capacidad de crear ideas nuevas." data-en="Ability to create new ideas.">Capacidad de crear ideas nuevas.</td></tr>
+                    <tr><td class="translate" data-es="Estilo" data-en="Style">Estilo</td><td class="translate" data-es="Sello personal artístico." data-en="Personal artistic mark.">Sello personal artístico.</td></tr>
+                    <tr><td class="translate" data-es="Iluminación" data-en="Lighting">Iluminación</td><td class="translate" data-es="Uso de luz en escena." data-en="Use of light on stage.">Uso de luz en escena.</td></tr>
+                    <tr><td class="translate" data-es="Talento" data-en="Talent">Talento</td><td class="translate" data-es="Capacidad especial artística." data-en="Special artistic ability.">Capacidad especial artística.</td></tr>
+                    <tr><td class="translate" data-es="Vocalización" data-en="Vocalization">Vocalización</td><td class="translate" data-es="Articulación al cantar." data-en="Articulation while singing.">Articulación al cantar.</td></tr>
+                    <tr><td class="translate" data-es="Destreza" data-en="Skillfulness">Destreza</td><td class="translate" data-es="Agilidad para hacer algo bien." data-en="Agility to do something well.">Agilidad para hacer algo bien.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3 class="translate" data-es="SENA BATALLA DE TALENTOS" data-en="SENA TALENT BATTLE">SENA BATALLA DE TALENTOS</h3>
+            <p class="translate" data-es="Diseñado para inspirar, competir y destacar." data-en="Designed to inspire, compete and highlight.">Diseñado para inspirar, competir y destacar.</p>
+            <div class="footer-line" style="width: 100px; height: 2px; background: var(--green); margin: 20px auto;"></div>
+            <p class="copyright">&copy; 2026 - SENA - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/translator.js"></script>
+</body>
+</html>

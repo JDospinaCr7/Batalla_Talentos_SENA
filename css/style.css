@@ -1,0 +1,106 @@
+:root {
+    --green: #39ff14;
+    --dark: #050505;
+    --card: #111111;
+    --text: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+html { scroll-behavior: smooth; }
+body { background: var(--dark); color: var(--text); overflow-x: hidden; }
+
+/* Fondo tipo "Matrix" */
+.bg-grid {
+    position: fixed; inset: 0; z-index: -2;
+    background-image: linear-gradient(rgba(57,255,20,.04) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(57,255,20,.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+/* Header */
+header {
+    position: fixed; top: 0; width: 100%; display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 80px; background: rgba(0,0,0,.8); backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(57,255,20,.2); z-index: 999;
+}
+
+.logo h1 { font-size: 2rem; font-weight: 800; }
+.logo span { color: var(--green); font-size: 10px; letter-spacing: 3px; display: block; }
+nav { display: flex; gap: 30px; }
+nav a { color: white; text-decoration: none; transition: .3s; font-weight: 500; }
+nav a:hover { color: var(--green); }
+
+/* Hero */
+.hero {
+    height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center;
+    background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.9)), url("https://images.unsplash.com/photo-1501386761578-eac5c94b800a");
+    background-size: cover; background-position: center; background-attachment: fixed;
+}
+.hero h1 { font-size: clamp(3rem, 10vw, 6rem); line-height: 1; text-transform: uppercase; }
+.hero span { color: var(--green); animation: glow 2s infinite; }
+.btn-secondary {
+    padding: 15px 40px; border: 2px solid var(--green); border-radius: 50px;
+    color: white; text-decoration: none; display: inline-block; transition: .4s;
+    margin-top: 20px;
+}
+.btn-secondary:hover { background: var(--green); color: black; box-shadow: 0 0 20px var(--green); }
+
+/* Categorías (Hexágonos) */
+.categorias { padding: 100px 20px; text-align: center; }
+.hex-grid { display: flex; justify-content: center; flex-wrap: wrap; gap: 50px; }
+.hex {
+    width: 220px; height: 250px; position: relative; cursor: pointer; transition: .4s;
+    clip-path: polygon(25% 6%, 75% 6%, 100% 50%, 75% 94%, 25% 94%, 0 50%);
+    border: 2px solid var(--green); overflow: hidden;
+}
+.hex:hover { transform: translateY(-10px); box-shadow: 0 0 30px var(--green); }
+.hex img { width: 100%; height: 100%; object-fit: cover; transition: .5s; }
+.hex:hover img { transform: scale(1.1); }
+.hex span {
+    position: absolute; bottom: 0; width: 100%; text-align: center;
+    background: rgba(0,0,0,.8); padding: 15px 0; font-weight: 700;
+}
+
+/* Glosario */
+.glosario-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.term-card {
+    background: #0a0a0a;
+    border: 1px solid rgba(57, 255, 20, 0.2);
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+.term-card:hover {
+    border-color: var(--green);
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.2);
+    transform: translateY(-5px);
+}
+.term-card h4 { color: var(--green); margin-bottom: 10px; font-size: 1.3rem; text-transform: uppercase; }
+.term-card p { color: #cccccc; font-size: 0.95rem; line-height: 1.6; }
+
+/* Modal */
+.modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,.9); z-index: 3000; align-items: center; justify-content: center; }
+.modal-content { width: 90%; max-width: 700px; background: #111; padding: 30px; border-radius: 20px; border: 1px solid var(--green); position: relative; }
+.close { position: absolute; top: 10px; right: 20px; font-size: 35px; cursor: pointer; color: var(--green); }
+
+/* Footer */
+footer { padding: 50px 20px; background: #0a0a0a; border-top: 1px solid rgba(57,255,20, 0.3); text-align: center; margin-top: 50px; }
+.footer-line { width: 100px; height: 2px; background: var(--green); margin: 20px auto; }
+.copyright { font-size: 0.8rem; opacity: 0.6; margin-top: 10px; }
+
+/* Animaciones */
+@keyframes glow { 0%, 100% { text-shadow: 0 0 10px #39ff14; } 50% { text-shadow: 0 0 20px #39ff14; } }
+
+/* Responsive */
+@media(max-width:768px) {
+    header { padding: 20px; }
+    .hero h1 { font-size: 3rem; }
+    .hex { width: 180px; height: 200px; }
+}
